@@ -1,0 +1,39 @@
+# ============ Python Backend ============
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+.env
+!.env.example
+
+# Upload temp files
+backend/uploads/
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============ Node.js Frontend ============
+node_modules/
+.next/
+out/
+.cache/
+
+# Env files
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# ============ Misc ============
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
